@@ -1,0 +1,1 @@
+untuk membuka simpan file di htdocs, nyalakan XAMPP, buka panel addmin lalu import db_perpustakaan.sql,konfigurasikan lagi koneksi.php jika sql anda berbeda atau memiliki password, lalu paste localhost/perpustakaan/login.php di browser.
